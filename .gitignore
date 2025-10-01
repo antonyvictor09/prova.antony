@@ -1,0 +1,77 @@
+#1 - Contagem regressiva (10 até 0, pausa de 1 segundo)
+
+
+import time
+
+for i in range(10, -1, -1): print(i)
+
+time.sleep(1)
+
+print(" BOOM! Explodiu!")
+
+#2 - Números pares de 1 a 50
+for i in range(2, 51, 2):
+    print(i, end=" ")
+#3 - Soma dos ímpares múltiplos de 3 entre 1 e 50
+soma = 0
+for i in range(1, 51, 2):  # só ímpares
+    if i % 3 == 0:
+        soma += i
+print("Soma dos ímpares múltiplos de 3:", soma)
+#4 - Tabuada de um número (com FOR)
+num = int(input("Digite um número para ver a tabuada: "))
+for i in range(1, 11):
+    print(f"{num} x {i} = {num * i}")
+#5 - Soma apenas dos pares (entre 6 números digitados)
+soma = 0
+for i in range(6):
+    n = int(input(f"Digite o {i+1}º número: "))
+    if n % 2 == 0:
+        soma += n
+print("Soma dos números pares digitados:", soma)
+#6 - Progressão Aritmética (10 termos)
+primeiro = int(input("Digite o primeiro termo: "))
+razao = int(input("Digite a razão da PA: "))
+
+for i in range(10):
+    print(primeiro + i * razao, end=" → ")
+print("Fim")
+#7 - Verificar se frase é palíndromo
+frase = input("Digite uma frase: ").replace(" ", "").lower()
+if frase == frase[::-1]:
+    print("É um palíndromo!")
+else:
+    print("Não é um palíndromo.")
+#8 - Maioridade (7 pessoas)
+from datetime import date
+
+ano_atual = date.today().year
+maiores = 0
+menores = 0
+
+for i in range(7):
+    ano = int(input(f"Digite o ano de nascimento da {i+1}ª pessoa: "))
+    idade = ano_atual - ano
+    if idade >= 18:
+        maiores += 1
+    else:
+        menores += 1
+
+print(f"Maiores de idade: {maiores}")
+print(f"Menores de idade: {menores}")
+#9 - Maior e menor peso (5 pessoas)
+pesos = []
+
+for i in range(5):
+    p = float(input(f"Digite o peso da {i+1}ª pessoa: "))
+    pesos.append(p)
+
+print("Maior peso:", max(pesos))
+print("Menor peso:", min(pesos))
+#10 - Contagem progressiva de 0 a 10 (2 segundos)
+
+import time
+
+for i in range(11):
+    print(i)
+    time.sleep(2)
